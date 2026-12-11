@@ -33,3 +33,6 @@ fix-file-association.bat
 
 # Tests
 .pytest_cache/
+
+# Scratch
+temp/
